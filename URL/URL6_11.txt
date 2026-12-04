@@ -1,2 +1,2 @@
-Artifact : Scroll quest (A Game to learn German)
+Artifact : Scroll quest (A Game to learn German) Note: Music is off by default
 https://335453.github.io/Scroll_Quest_Open_Villages.html
